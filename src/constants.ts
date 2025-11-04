@@ -2,7 +2,7 @@ export const ROUTES = {
   HOME: "/",
   SIGN_IN: "/signin",
   SIGN_UP: "/signup",
-} as const;
+};
 
 export const MINIMUM_PASSWORD_LENGTH = 6;
 
