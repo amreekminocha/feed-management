@@ -1,10 +1,10 @@
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
-import "./App.css";
 import { ROUTES } from "./constants";
 import { useGlobalState } from "./hooks";
 import { Header } from "./components/header";
 import { AuthModal } from "./components/auth-modal";
+import "./app.css";
 
 const Home = lazy(() => import("./pages/home"));
 const SignIn = lazy(() => import("./pages/sign-in"));
